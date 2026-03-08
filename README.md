@@ -1,6 +1,6 @@
 # THE GYM WORLD
 
-A high-end, Awwwards-winning luxury editorial website built for a premium gym facility. This project focuses heavily on severe contrast, massive typography, and butter-smooth web experiences, moving entirely away from basic generic layouts.
+A high-end website built for a premium gym facility. This project focuses heavily on severe contrast, massive typography, and butter-smooth web experiences, moving entirely away from basic generic layouts.
 
 It includes a fully functional, secure **Admin Portal** powered by Firebase, allowing staff to manage gym memberships, track active subscriptions, and automatically flag expiring personnel.
 
